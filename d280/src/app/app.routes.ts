@@ -1,3 +1,8 @@
 import { Routes } from '@angular/router';
+import { MapComponent } from './map/map.component';
+import { MapInfoComponent } from './map-info/map-info.component';
 
-export const routes: Routes = [];
+export const routes: Routes = [
+    {path: 'map', component: MapComponent },
+    {path: 'map-info', component: MapInfoComponent}
+];

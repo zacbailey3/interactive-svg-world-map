@@ -1,0 +1,55 @@
+path {
+    fill: rgb(59, 59, 59);
+    cursor: pointer;
+}
+
+path:hover {
+    fill: darkgreen;
+}
+
+.subheading {
+    font-weight: normal;
+    font-size: 1rem;
+    margin-top: 0.5rem;
+    color: #d0e0f0;
+  }
+
+.page-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+.header-strip {
+    background-color: #003366;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+  }
+  
+.map-layout {
+    flex: 1;
+    display: flex;
+    overflow: hidden;
+  }
+  
+.map-column {
+    flex: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0f0f0;
+  }
+  
+.map-column svg {
+    width: 100%;
+    height: auto;
+    max-height: 90%;
+  }
+  
+.info-column {
+    flex: 1;
+    padding: 1rem;
+    background-color: #ffffff;
+    overflow-y: auto;
+  }
