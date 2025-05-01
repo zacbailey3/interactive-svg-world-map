@@ -1,10 +1,14 @@
-## Project Configuration
+Interactive World Map – Angular Project
 
-Zachary Bailey D280 Project
+Student Name: Zachary Bailey
+Student ID: 012073529
 
-**Student ID:**  012073529
+Project Configuration
 
-**Angular CLI:** 19.2.9
-**Node:** 22.14.0
-**Package Manager:** npm 11.3.0
-**OS:** win32 x64
+Angular CLI: 19.2.9
+
+Node: 22.14.0
+
+Package Manager (npm): 11.3.0
+
+Operating System: Windows (win32 x64)
